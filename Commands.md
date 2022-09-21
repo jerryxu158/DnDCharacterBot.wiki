@@ -1,4 +1,5 @@
 This is a list of all current commands in the bot and the parameters that go along with them. 
+
 ALL PARAMETERS MUST BE COMMA SEPARATED IN ORDER FOR THE BOT TO WORK
 
 $addFeature characterName, feature
